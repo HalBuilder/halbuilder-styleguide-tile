@@ -17,6 +17,12 @@
   <description>HalBuilder Style Guide Enforcement Tile</description>
   <url>http://www.gotohal.net</url>
 
+  <scm>
+    <connection>scm:git:git@github.com:HalBuilder/halbuilder-styleguide-tile.git</connection>
+    <developerConnection>scm:git:git@github.com:HalBuilder/halbuilder-styleguide-tile.git</developerConnection>
+    <url>http://www.gotohal.net</url>
+  </scm>
+
   <build>
     <plugins>
       <plugin>
